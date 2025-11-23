@@ -1,0 +1,277 @@
+============================================================
+VEHICLE DETECTION SYSTEM (C++)
+============================================================
+Output directory: output
+Initializing components...
+Model loaded using OpenCV DNN: yolo11n.onnx
+Tracker initialized.
+Line counter initialized with line from (0, 1350) to (2560, 1350)
+Video processor ready.
+Processing video: samples\video.mp4
+Video properties: 2560x1440 @ 15 FPS, 1740 frames
+Output will be saved to: output/result.mp4
+Processing frames...
+DEBUG: OpenCV DNN output shape: [1, 84, 8400]
+DEBUG: Output size: 705600, num_detections: 8400, num_features: 84
+DEBUG: Confidence threshold: 0.5
+DEBUG: Allowed classes: 2 3 5 7 0 
+DEBUG Sample 0: class=2, score=0.141644, center=(281439,445859), size=(36908,16066.7)
+DEBUG Sample 1: class=2, score=0.316028, center=(281252,470167), size=(38640,44778.5)
+DEBUG Sample 2: class=2, score=0.322201, center=(281440,473691), size=(37772.3,42162.1)
+DEBUG Sample 3: class=2, score=0.192842, center=(279642,473132), size=(41278.4,45277.8)
+DEBUG Sample 4: class=2, score=0.400519, center=(240378,495176), size=(60398.4,53110.5)
+Frame 0: Raw detections=0
+Frame 0: Tracked objects=0
+DEBUG: Drawing line from (0,1350) to (2559,1350) on frame size 2560x1440
+DEBUG Frame 30: Checked=252000, Conf>thresh=1166, ClassOK=1166, Final=0
+Processed 30 / 1740 frames
+Frame 30: Raw detections=0
+Frame 30: Tracked objects=0
+DEBUG Frame 60: Checked=252000, Conf>thresh=1259, ClassOK=1259, Final=0
+Processed 60 / 1740 frames
+Frame 60: Raw detections=0
+Frame 60: Tracked objects=0
+DEBUG Frame 90: Checked=252000, Conf>thresh=1094, ClassOK=1094, Final=0
+Processed 90 / 1740 frames
+Frame 90: Raw detections=0
+Frame 90: Tracked objects=0
+DEBUG Frame 120: Checked=252000, Conf>thresh=1376, ClassOK=1376, Final=0
+Processed 120 / 1740 frames
+Frame 120: Raw detections=0
+Frame 120: Tracked objects=0
+DEBUG Frame 150: Checked=252000, Conf>thresh=827, ClassOK=827, Final=0
+Processed 150 / 1740 frames
+Frame 150: Raw detections=0
+Frame 150: Tracked objects=0
+DEBUG Frame 180: Checked=252000, Conf>thresh=867, ClassOK=867, Final=0
+Processed 180 / 1740 frames
+Frame 180: Raw detections=0
+Frame 180: Tracked objects=0
+DEBUG Frame 210: Checked=252000, Conf>thresh=982, ClassOK=982, Final=0
+Processed 210 / 1740 frames
+Frame 210: Raw detections=0
+Frame 210: Tracked objects=0
+DEBUG Frame 240: Checked=252000, Conf>thresh=1444, ClassOK=1444, Final=0
+Processed 240 / 1740 frames
+Frame 240: Raw detections=0
+Frame 240: Tracked objects=0
+DEBUG Frame 270: Checked=252000, Conf>thresh=1207, ClassOK=1207, Final=0
+Processed 270 / 1740 frames
+Frame 270: Raw detections=0
+Frame 270: Tracked objects=0
+DEBUG Frame 300: Checked=252000, Conf>thresh=1128, ClassOK=1128, Final=0
+Processed 300 / 1740 frames
+Frame 300: Raw detections=0
+Frame 300: Tracked objects=0
+DEBUG Frame 330: Checked=252000, Conf>thresh=1012, ClassOK=1012, Final=0
+Processed 330 / 1740 frames
+Frame 330: Raw detections=0
+Frame 330: Tracked objects=0
+DEBUG Frame 360: Checked=252000, Conf>thresh=1031, ClassOK=1031, Final=0
+Processed 360 / 1740 frames
+Frame 360: Raw detections=0
+Frame 360: Tracked objects=0
+DEBUG Frame 390: Checked=252000, Conf>thresh=924, ClassOK=924, Final=0
+Processed 390 / 1740 frames
+Frame 390: Raw detections=0
+Frame 390: Tracked objects=0
+DEBUG Frame 420: Checked=252000, Conf>thresh=715, ClassOK=715, Final=0
+Processed 420 / 1740 frames
+Frame 420: Raw detections=0
+Frame 420: Tracked objects=0
+DEBUG Frame 450: Checked=252000, Conf>thresh=933, ClassOK=933, Final=0
+Processed 450 / 1740 frames
+Frame 450: Raw detections=0
+Frame 450: Tracked objects=0
+DEBUG Frame 480: Checked=252000, Conf>thresh=878, ClassOK=878, Final=0
+Processed 480 / 1740 frames
+Frame 480: Raw detections=0
+Frame 480: Tracked objects=0
+DEBUG Frame 510: Checked=252000, Conf>thresh=1085, ClassOK=1085, Final=0
+Processed 510 / 1740 frames
+Frame 510: Raw detections=0
+Frame 510: Tracked objects=0
+DEBUG Frame 540: Checked=252000, Conf>thresh=1376, ClassOK=1376, Final=0
+Processed 540 / 1740 frames
+Frame 540: Raw detections=0
+Frame 540: Tracked objects=0
+DEBUG Frame 570: Checked=252000, Conf>thresh=1105, ClassOK=1104, Final=0
+Processed 570 / 1740 frames
+Frame 570: Raw detections=0
+Frame 570: Tracked objects=0
+DEBUG Frame 600: Checked=252000, Conf>thresh=1265, ClassOK=1264, Final=0
+Processed 600 / 1740 frames
+Frame 600: Raw detections=0
+Frame 600: Tracked objects=0
+DEBUG Frame 630: Checked=252000, Conf>thresh=1210, ClassOK=1210, Final=0
+Processed 630 / 1740 frames
+Frame 630: Raw detections=0
+Frame 630: Tracked objects=0
+DEBUG Frame 660: Checked=252000, Conf>thresh=1510, ClassOK=1510, Final=0
+Processed 660 / 1740 frames
+Frame 660: Raw detections=0
+Frame 660: Tracked objects=0
+DEBUG Frame 690: Checked=252000, Conf>thresh=1230, ClassOK=1230, Final=0
+Processed 690 / 1740 frames
+Frame 690: Raw detections=0
+Frame 690: Tracked objects=0
+DEBUG Frame 720: Checked=252000, Conf>thresh=1189, ClassOK=1189, Final=0
+Processed 720 / 1740 frames
+Frame 720: Raw detections=0
+Frame 720: Tracked objects=0
+DEBUG Frame 750: Checked=252000, Conf>thresh=1417, ClassOK=1417, Final=0
+Processed 750 / 1740 frames
+Frame 750: Raw detections=0
+Frame 750: Tracked objects=0
+DEBUG Frame 780: Checked=252000, Conf>thresh=1629, ClassOK=1629, Final=0
+Processed 780 / 1740 frames
+Frame 780: Raw detections=0
+Frame 780: Tracked objects=0
+DEBUG Frame 810: Checked=252000, Conf>thresh=1563, ClassOK=1563, Final=0
+Processed 810 / 1740 frames
+Frame 810: Raw detections=0
+Frame 810: Tracked objects=0
+DEBUG Frame 840: Checked=252000, Conf>thresh=1482, ClassOK=1482, Final=0
+Processed 840 / 1740 frames
+Frame 840: Raw detections=0
+Frame 840: Tracked objects=0
+DEBUG Frame 870: Checked=252000, Conf>thresh=1397, ClassOK=1397, Final=0
+Processed 870 / 1740 frames
+Frame 870: Raw detections=0
+Frame 870: Tracked objects=0
+DEBUG Frame 900: Checked=252000, Conf>thresh=1273, ClassOK=1273, Final=0
+Processed 900 / 1740 frames
+Frame 900: Raw detections=0
+Frame 900: Tracked objects=0
+DEBUG Frame 930: Checked=252000, Conf>thresh=1404, ClassOK=1404, Final=0
+Processed 930 / 1740 frames
+Frame 930: Raw detections=0
+Frame 930: Tracked objects=0
+DEBUG Frame 960: Checked=252000, Conf>thresh=1221, ClassOK=1221, Final=0
+Processed 960 / 1740 frames
+Frame 960: Raw detections=0
+Frame 960: Tracked objects=0
+DEBUG Frame 990: Checked=252000, Conf>thresh=1103, ClassOK=1103, Final=0
+Processed 990 / 1740 frames
+Frame 990: Raw detections=0
+Frame 990: Tracked objects=0
+DEBUG Frame 1020: Checked=252000, Conf>thresh=851, ClassOK=851, Final=0
+Processed 1020 / 1740 frames
+Frame 1020: Raw detections=0
+Frame 1020: Tracked objects=0
+DEBUG Frame 1050: Checked=252000, Conf>thresh=433, ClassOK=427, Final=0
+Processed 1050 / 1740 frames
+Frame 1050: Raw detections=0
+Frame 1050: Tracked objects=0
+DEBUG Frame 1080: Checked=252000, Conf>thresh=629, ClassOK=617, Final=0
+Processed 1080 / 1740 frames
+Frame 1080: Raw detections=0
+Frame 1080: Tracked objects=0
+DEBUG Frame 1110: Checked=252000, Conf>thresh=861, ClassOK=855, Final=0
+Processed 1110 / 1740 frames
+Frame 1110: Raw detections=0
+Frame 1110: Tracked objects=0
+DEBUG Frame 1140: Checked=252000, Conf>thresh=919, ClassOK=912, Final=0
+Processed 1140 / 1740 frames
+Frame 1140: Raw detections=0
+Frame 1140: Tracked objects=0
+DEBUG Frame 1170: Checked=252000, Conf>thresh=1000, ClassOK=941, Final=0
+Processed 1170 / 1740 frames
+Frame 1170: Raw detections=0
+Frame 1170: Tracked objects=0
+DEBUG Frame 1200: Checked=252000, Conf>thresh=1043, ClassOK=1009, Final=0
+Processed 1200 / 1740 frames
+Frame 1200: Raw detections=0
+Frame 1200: Tracked objects=0
+DEBUG Frame 1230: Checked=252000, Conf>thresh=1002, ClassOK=1002, Final=0
+Processed 1230 / 1740 frames
+Frame 1230: Raw detections=0
+Frame 1230: Tracked objects=0
+DEBUG Frame 1260: Checked=252000, Conf>thresh=711, ClassOK=711, Final=0
+Processed 1260 / 1740 frames
+Frame 1260: Raw detections=0
+Frame 1260: Tracked objects=0
+DEBUG Frame 1290: Checked=252000, Conf>thresh=597, ClassOK=597, Final=0
+Processed 1290 / 1740 frames
+Frame 1290: Raw detections=0
+Frame 1290: Tracked objects=0
+DEBUG Frame 1320: Checked=252000, Conf>thresh=958, ClassOK=958, Final=0
+Processed 1320 / 1740 frames
+Frame 1320: Raw detections=0
+Frame 1320: Tracked objects=0
+DEBUG Frame 1350: Checked=252000, Conf>thresh=1082, ClassOK=1082, Final=0
+Processed 1350 / 1740 frames
+Frame 1350: Raw detections=0
+Frame 1350: Tracked objects=0
+DEBUG Frame 1380: Checked=252000, Conf>thresh=970, ClassOK=970, Final=0
+Processed 1380 / 1740 frames
+Frame 1380: Raw detections=0
+Frame 1380: Tracked objects=0
+DEBUG Frame 1410: Checked=252000, Conf>thresh=1066, ClassOK=1066, Final=0
+Processed 1410 / 1740 frames
+Frame 1410: Raw detections=0
+Frame 1410: Tracked objects=0
+DEBUG Frame 1440: Checked=252000, Conf>thresh=870, ClassOK=870, Final=0
+Processed 1440 / 1740 frames
+Frame 1440: Raw detections=0
+Frame 1440: Tracked objects=0
+DEBUG Frame 1470: Checked=252000, Conf>thresh=988, ClassOK=988, Final=0
+Processed 1470 / 1740 frames
+Frame 1470: Raw detections=0
+Frame 1470: Tracked objects=0
+DEBUG Frame 1500: Checked=252000, Conf>thresh=1030, ClassOK=1030, Final=0
+Processed 1500 / 1740 frames
+Frame 1500: Raw detections=0
+Frame 1500: Tracked objects=0
+DEBUG Frame 1530: Checked=252000, Conf>thresh=915, ClassOK=915, Final=0
+Processed 1530 / 1740 frames
+Frame 1530: Raw detections=0
+Frame 1530: Tracked objects=0
+DEBUG Frame 1560: Checked=252000, Conf>thresh=964, ClassOK=964, Final=0
+Processed 1560 / 1740 frames
+Frame 1560: Raw detections=0
+Frame 1560: Tracked objects=0
+DEBUG Frame 1590: Checked=252000, Conf>thresh=826, ClassOK=826, Final=0
+Processed 1590 / 1740 frames
+Frame 1590: Raw detections=0
+Frame 1590: Tracked objects=0
+DEBUG Frame 1620: Checked=252000, Conf>thresh=822, ClassOK=822, Final=0
+Processed 1620 / 1740 frames
+Frame 1620: Raw detections=0
+Frame 1620: Tracked objects=0
+DEBUG Frame 1650: Checked=252000, Conf>thresh=872, ClassOK=872, Final=0
+Processed 1650 / 1740 frames
+Frame 1650: Raw detections=0
+Frame 1650: Tracked objects=0
+DEBUG Frame 1680: Checked=252000, Conf>thresh=973, ClassOK=973, Final=0
+Processed 1680 / 1740 frames
+Frame 1680: Raw detections=0
+Frame 1680: Tracked objects=0
+DEBUG Frame 1710: Checked=252000, Conf>thresh=961, ClassOK=961, Final=0
+Processed 1710 / 1740 frames
+Frame 1710: Raw detections=0
+Frame 1710: Tracked objects=0
+DEBUG Frame 1740: Checked=252000, Conf>thresh=861, ClassOK=861, Final=0
+Processed 1740 / 1740 frames
+
+✅ Video writer released. Output file: output/result.mp4
+
+✅ Frames processed: 1740 / 1740
+✅ Frames written to output: 1740
+✅ Output file verified: output/result.mp4
+
+==================================================
+PROCESSING COMPLETE
+==================================================
+
+📊 TOTAL UNIQUE VEHICLES DETECTED: 0
+
+🚦 LINE CROSSING STATISTICS:
+  Total crossings: 0
+  Up: 0
+  Down: 0
+  Left: 0
+  Right: 0
+
+📝 Crossing events logged: 0
+==================================================

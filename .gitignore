@@ -1,0 +1,41 @@
+# Build directories
+build/
+cmake-build-*/
+*.build/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files
+output/
+*.mp4
+*.avi
+
+# Model files (large)
+*.onnx
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+samples
+output
+build_simple.bat
+*.md
+*.ps1
