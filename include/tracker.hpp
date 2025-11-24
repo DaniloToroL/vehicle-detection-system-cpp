@@ -41,6 +41,8 @@ private:
         float confidence;
         std::vector<cv::Point2f> trajectory;
         
+        cv::Point2f velocity; // Add this: (dx, dy) per frame
+
         // Class voting mechanism to maintain consistent labels
         std::map<int, int> class_votes;  // class_id -> vote count
         int stable_class_id;  // The stable class ID after voting
@@ -55,5 +57,9 @@ private:
     cv::Point2f calculate_centroid(const std::vector<float>& bbox);
     void update_tracks(const std::vector<Detection>& detections);
     void predict();
+
+    // Add these helper declarations
+    void update_track_data(size_t track_idx, const Detection& det);
+    void create_new_track(const Detection& det);
 };
 
